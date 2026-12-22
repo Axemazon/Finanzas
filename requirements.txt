@@ -1,0 +1,8 @@
+jupyter
+yfinance
+pandas
+numpy
+scipy
+matplotlib
+cvxpy
+statsmodels
